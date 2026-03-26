@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ajedrez a 4 Jugadores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>&#9818; Ajedrez a 4 Jugadores</h1>
+
+  <div class="top-bar">
+    <div id="status">Turno: <span id="turn"></span></div>
+    <div id="check-alert" class="check-alert hidden">&#161;JAQUE!</div>
+    <button id="restart">Reiniciar Partida</button>
+    <div style="display:flex;align-items:center;gap:8px">
+      <button id="prev-bg">◀</button>
+      <span id="bg-index-display">0</span>
+      <button id="next-bg">▶</button>
+    </div>
+    <button id="mute-toggle">Sonidos: ON</button>
+  </div>
+
+  <div class="game-area">
+    <div class="board-wrapper">
+      <div class="score-corner score-top-left" id="score-yellow">
+        <span class="dot yellow-dot"></span> Amarillo: <b>0</b>
+      </div>
+      <div class="score-corner score-top-right" id="score-green">
+        <span class="dot green-dot"></span> Verde: <b>0</b>
+      </div>
+      <div id="board" class="board"></div>
+      <div class="score-corner score-bottom-left" id="score-blue">
+        <span class="dot blue-dot"></span> Azul: <b>0</b>
+      </div>
+      <div class="score-corner score-bottom-right" id="score-red">
+        <span class="dot red-dot"></span> Rojo: <b>0</b>
+      </div>
+    </div>
+    <div class="right-panel">
+      <div class="player-panel" id="player-panel"></div>
+      <div class="log-panel">
+        <h3>Log</h3>
+        <div id="log" class="log"></div>
+      </div>
+    </div>
+  </div>
+
+  <details>
+    <summary>Reglas y puntuaci&oacute;n</summary>
+    <ul>
+      <li>Turnos: Amarillo &rarr; Verde &rarr; Rojo &rarr; Azul (sentido horario)</li>
+      <li>Jaque mate a un oponente: <b>+20 pts</b></li>
+      <li>Captura de pe&oacute;n o dama coronada: <b>+1</b> &middot; Caballo: <b>+3</b> &middot; Alfil: <b>+5</b> &middot; Torre: <b>+5</b> &middot; Dama: <b>+9</b></li>
+      <li>Los peones pueden avanzar 2 casillas en su primer movimiento</li>
+      <li>Los peones coronan a dama al llegar a la 8&ordf; fila de otro jugador</li>
+      <li>Si est&aacute;s en jaque, debes librarte. Si no puedes: jaque mate.</li>
+      <li>Las piezas de un jugador eliminado quedan grises e inertes en el tablero.</li>
+      <li>La partida termina cuando solo queda un jugador activo.</li>
+    </ul>
+  </details>
+
+  <script src="script.js"></script>
+  <!-- AI engine (order matters: eval → engine → search → agents) -->
+  <script src="ai/eval.js"></script>
+  <script src="ai/engine.js"></script>
+  <script src="ai/search/paranoid.js"></script>
+  <script src="ai/agents/random.js"></script>
+  <script src="ai/agents/greedy.js"></script>
+  <script src="ai/agents/greedy2.js"></script>
+  <script src="ai/agents/mate.js"></script>
+  <script src="ai/agents/minimax.js"></script>
+  <script src="ai/agents/greedyDecisivo.js"></script>
+  <!-- TensorFlow.js (load before tfjs agent) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+  <script src="ai/agents/tfjs.js"></script>
+</body>
+</html>

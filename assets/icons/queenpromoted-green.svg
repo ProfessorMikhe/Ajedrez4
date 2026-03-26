@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="100%" height="100%">
+  <defs>
+    <style>
+      .pieza {
+        font-family: Arial, sans-serif;
+        font-size: 60px;
+        text-anchor: middle;
+        dominant-baseline: central;
+        stroke-width: 1px;
+        stroke-linejoin: round;
+      }
+      /* Equipo Amarillo */
+      .amarillo { fill: #d49a37; stroke: #6b4d18; }
+      /* Equipo Verde */
+      .verde { fill: #5a9e54; stroke: #234a20; }
+      /* Equipo Rojo */
+      .rojo { fill: #b83b3b; stroke: #5d1717; }
+      /* Equipo Azul */
+      .azul { fill: #4a85c2; stroke: #1d3c5e; }
+      
+      /* NUEVO: Equipo Escala de Grises */
+      .gris { fill: #808080; stroke: #2a2a2a; }
+    </style>
+    
+    <text id="peon" class="pieza">&#9823;</text> <text id="caballo" class="pieza">&#9822;</text> <text id="alfil" class="pieza">&#9821;</text> <text id="torre" class="pieza">&#9820;</text> <text id="reina" class="pieza">&#9819;</text> <text id="rey-real" class="pieza">&#9818;</text> </defs>
+
+    <use href="#reina" x="30" y="31" class="verde" />
+    <text x="42" y="57" class="verde"> ★ </text>
+</svg>

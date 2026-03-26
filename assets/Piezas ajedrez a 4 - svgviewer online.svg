@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <style>
+      .pieza {
+        font-family: Arial, sans-serif;
+        font-size: 60px;
+        text-anchor: middle;
+        dominant-baseline: central;
+        stroke-width: 1px;
+        stroke-linejoin: round;
+      }
+      /* Equipo Amarillo */
+      .amarillo { fill: #d49a37; stroke: #6b4d18; }
+      /* Equipo Verde */
+      .verde { fill: #5a9e54; stroke: #234a20; }
+      /* Equipo Rojo */
+      .rojo { fill: #b83b3b; stroke: #5d1717; }
+      /* Equipo Azul */
+      .azul { fill: #4a85c2; stroke: #1d3c5e; }
+      
+      /* NUEVO: Equipo Escala de Grises */
+      .gris { fill: #808080; stroke: #2a2a2a; }
+    </style>
+    
+    <text id="peon" class="pieza">&#9823;</text> <text id="caballo" class="pieza">&#9822;</text> <text id="alfil" class="pieza">&#9821;</text> <text id="torre" class="pieza">&#9820;</text> <text id="reina" class="pieza">&#9819;</text> <text id="rey-real" class="pieza">&#9818;</text> </defs>
+
+  <use href="#rey-real" x="100" y="100" class="amarillo" />
+  <use href="#reina" x="170" y="100" class="amarillo" />
+  <use href="#torre" x="240" y="100" class="amarillo" />
+  <use href="#alfil" x="310" y="100" class="amarillo" />
+  <use href="#caballo" x="380" y="100" class="amarillo" />
+  <use href="#peon" x="450" y="100" class="amarillo" />
+
+  <use href="#rey-real" x="100" y="200" class="verde" />
+  <use href="#reina" x="170" y="200" class="verde" />
+  <use href="#torre" x="240" y="200" class="verde" />
+  <use href="#alfil" x="310" y="200" class="verde" />
+  <use href="#caballo" x="380" y="200" class="verde" />
+  <use href="#peon" x="450" y="200" class="verde" />
+
+  <use href="#rey-real" x="100" y="300" class="rojo" />
+  <use href="#reina" x="170" y="300" class="rojo" />
+  <use href="#torre" x="240" y="300" class="rojo" />
+  <use href="#alfil" x="310" y="300" class="rojo" />
+  <use href="#caballo" x="380" y="300" class="rojo" />
+  <use href="#peon" x="450" y="300" class="rojo" />
+
+  <use href="#rey-real" x="100" y="400" class="azul" />
+  <use href="#reina" x="170" y="400" class="azul" />
+  <use href="#torre" x="240" y="400" class="azul" />
+  <use href="#alfil" x="310" y="400" class="azul" />
+  <use href="#caballo" x="380" y="400" class="azul" />
+  <use href="#peon" x="450" y="400" class="azul" />
+
+  <use href="#rey-real" x="100" y="500" class="gris" />
+  <use href="#reina" x="170" y="500" class="gris" />
+  <use href="#torre" x="240" y="500" class="gris" />
+  <use href="#alfil" x="310" y="500" class="gris" />
+  <use href="#caballo" x="380" y="500" class="gris" />
+  <use href="#peon" x="450" y="500" class="gris" />
+</svg>
