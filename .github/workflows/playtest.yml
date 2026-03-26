@@ -5,11 +5,14 @@ on:
     paths:
       - 'ai/**'
       - 'tests/**'
+      - '.github/workflows/playtest.yml'
   workflow_dispatch:
 
 jobs:
   playtest:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
 
