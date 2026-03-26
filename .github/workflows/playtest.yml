@@ -1,0 +1,22 @@
+name: GreedyDecisivo Playtest
+
+on:
+  push:
+    paths:
+      - 'ai/**'
+      - 'tests/**'
+  workflow_dispatch:
+
+jobs:
+  playtest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run greedyDecisivo playtest
+        run: node tests/greedyDecisivo_playtest.js
